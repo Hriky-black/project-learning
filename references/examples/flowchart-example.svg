@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="916" viewBox="0 0 920 916" role="img">
+<rect width="920" height="916" fill="#ffffff"/>
+<text x="24" y="36" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="23" font-weight="700" fill="#7f1414">示例：用户登录校验功能</text>
+<rect x="26" y="56" width="868" height="846" rx="18" fill="#f2f2f2" stroke="#dcdcdc" stroke-width="1"/>
+<text x="460.0" y="92" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="19" font-weight="700" fill="#333333">校验登录状态</text>
+<path d="M 460.0 178.0 L 460.0 231.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="455.0,231.0 465.0,231.0 460.0,240.0" fill="#333333"/>
+<path d="M 460.0 290.0 L 460.0 343.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="455.0,343.0 465.0,343.0 460.0,352.0" fill="#333333"/>
+<path d="M 460.0 402.0 L 460.0 455.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="455.0,455.0 465.0,455.0 460.0,464.0" fill="#333333"/>
+<path d="M 460.0 560.0 L 460.0 587.9 L 643.0 587.9 L 643.0 613.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="638.0,613.0 648.0,613.0 643.0,622.0" fill="#333333"/>
+<text x="474.0" y="580.0" text-anchor="start" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#333333" stroke="#ffffff" stroke-width="4" paint-order="stroke">存在</text>
+<path d="M 460.0 560.0 L 460.0 587.9 L 277.0 587.9 L 277.0 613.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="272.0,613.0 282.0,613.0 277.0,622.0" fill="#333333"/>
+<text x="446.0" y="580.0" text-anchor="end" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#333333" stroke="#ffffff" stroke-width="4" paint-order="stroke">不存在</text>
+<path d="M 643.0 672.0 L 643.0 699.9 L 460.0 699.9 L 460.0 725.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="455.0,725.0 465.0,725.0 460.0,734.0" fill="#333333"/>
+<path d="M 460.0 784.0 L 460.0 811.9 L 473.0 811.9 L 473.0 837.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="468.0,837.0 478.0,837.0 473.0,846.0" fill="#333333"/>
+<path d="M 122.0 647.0 L 40.0 647.0 L 40.0 864.0 L 403.0 864.0" fill="none" stroke="#333333" stroke-width="1.8"/>
+<polygon points="403.0,859.0 403.0,869.0 412.0,864.0" fill="#333333"/>
+<rect x="412.0" y="142.0" width="96.0" height="36.0" rx="18.0" fill="#a61b1b"/>
+<text x="460.0" y="165.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#ffffff">开始</text>
+<rect x="305.0" y="240.0" width="310.0" height="50.0" rx="10" fill="#ffffff" stroke="#c62828" stroke-width="1.8"/>
+<rect x="321.0" y="253.0" width="46" height="24" rx="6" fill="#a61b1b"/>
+<text x="344.0" y="270.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">1-1</text>
+<text x="381.0" y="271.0" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#1f1f1f">请求并携带用户令牌</text>
+<rect x="305.0" y="352.0" width="310.0" height="50.0" rx="10" fill="#ffffff" stroke="#c62828" stroke-width="1.8"/>
+<rect x="321.0" y="365.0" width="46" height="24" rx="6" fill="#a61b1b"/>
+<text x="344.0" y="382.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">1-2</text>
+<text x="381.0" y="383.0" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#1f1f1f">根据令牌获取用户信息</text>
+<polygon points="460.0,464.0 585.0,512.0 460.0,560.0 335.0,512.0" fill="#a61b1b" stroke="#c62828" stroke-width="1.8"/>
+<text x="460.0" y="518.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">1-3 用户是否存在</text>
+<rect x="488.0" y="622.0" width="310.0" height="50.0" rx="10" fill="#ffffff" stroke="#c62828" stroke-width="1.8"/>
+<rect x="504.0" y="635.0" width="46" height="24" rx="6" fill="#a61b1b"/>
+<text x="527.0" y="652.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">2-1</text>
+<text x="564.0" y="653.0" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#1f1f1f">保存用户信息到请求上下文</text>
+<rect x="122.0" y="622.0" width="310.0" height="50.0" rx="10" fill="#ffffff" stroke="#c62828" stroke-width="1.8"/>
+<rect x="138.0" y="635.0" width="46" height="24" rx="6" fill="#a61b1b"/>
+<text x="161.0" y="652.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">2-2</text>
+<text x="198.0" y="653.0" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#1f1f1f">返回未登录错误提示</text>
+<rect x="305.0" y="734.0" width="310.0" height="50.0" rx="10" fill="#ffffff" stroke="#c62828" stroke-width="1.8"/>
+<rect x="321.0" y="747.0" width="46" height="24" rx="6" fill="#a61b1b"/>
+<text x="344.0" y="764.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#ffffff">2-3</text>
+<text x="381.0" y="765.0" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#1f1f1f">放行请求并返回业务结果</text>
+<rect x="412.0" y="846.0" width="96.0" height="36.0" rx="18.0" fill="#a61b1b"/>
+<text x="460.0" y="869.0" text-anchor="middle" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" font-weight="700" fill="#ffffff">结束</text>
+</svg>
